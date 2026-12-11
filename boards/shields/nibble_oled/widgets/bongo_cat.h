@@ -8,6 +8,7 @@ struct zmk_widget_bongo_cat {
     lv_obj_t *obj;
     lv_timer_t *idle_timer;
     uint32_t handled_press_count;
+    int64_t next_fast_strike_at;
 };
 
 int zmk_widget_bongo_cat_init(struct zmk_widget_bongo_cat *widget, lv_obj_t *parent);
